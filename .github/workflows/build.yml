@@ -30,7 +30,9 @@ jobs:
 
       - name: Build firmware
         shell: bash
-        run: sh sdk/tools/build.sh ../firmware/side-show
+        run: |
+          sed -i 's/-O2/-Oz/' sdk/tools/build.sh  # this showpiece needs the smaller build
+          sh sdk/tools/build.sh ../firmware/side-show
 
       - name: Validate firmware
         shell: bash

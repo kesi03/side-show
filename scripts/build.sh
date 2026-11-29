@@ -10,6 +10,7 @@ if [ -f scripts/fetch-sdk.sh ]; then
   sh scripts/fetch-sdk.sh
 fi
 
+sed -i 's/-O2/-Oz/' sdk/tools/build.sh  # this showpiece needs the smaller build
 sh sdk/tools/build.sh ../firmware/side-show
 python3 scripts/package.py
 node sdk/tools/vibe-check.mjs sdk/build/side-show.wasm \
