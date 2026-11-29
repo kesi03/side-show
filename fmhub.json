@@ -1,0 +1,11 @@
+{
+  "what": "A multi-channel showpiece for VIBE FM: eight playable channels with their own motors and song blocks, ten song sections, a 203-patch factory bank, five effect racks and a stack mode for layering everything.",
+  "author": "Kester Simm",
+  "kinds": [
+    "groove"
+  ],
+  "cheat": "https://github.com/kesi03/side-show/blob/main/side-show.cheat.html",
+  "image": "docs/card.png",
+  "color": "#8E24AA",
+  "sounds": "licensed: ShittyKit 1.2 by Sardonicus (DrumGizmo) CC BY 4.0 and mda Piano/ePiano ROMs by Paul Kellett MIT; other motors are synthesised or adapters"
+}
